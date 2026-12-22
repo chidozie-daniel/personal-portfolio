@@ -11,7 +11,7 @@ export default function ProjectsPage() {
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 px-6 py-16 sm:py-24">
       <header className="max-w-3xl">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+        <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
           Selected Work
         </p>
         <h1 className="mt-5 text-5xl font-medium leading-tight tracking-tight sm:text-7xl">
@@ -36,12 +36,16 @@ export default function ProjectsPage() {
                 </p>
 
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-                    {project.slug === "unihub" ? "Featured case study" : "Selected project"}
-                  </p>
+                  {project.slug === "unihub" && (
+                    <p className="editorial-label font-mono text-[10px] uppercase tracking-[0.18em]">
+                      Featured case study
+                    </p>
+                  )}
                   <Link
                     href={`/projects/${project.slug}`}
-                    className="mt-2 inline-flex items-center gap-2 text-2xl font-medium tracking-tight transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring sm:text-3xl"
+                    className={`mt-2 inline-flex items-center gap-2 text-2xl font-medium tracking-tight transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring sm:text-3xl ${
+                      project.slug !== "unihub" ? "project-title-rule" : ""
+                    }`}
                   >
                     {project.title}
                     <span aria-hidden="true" className="text-sm text-primary transition-transform group-hover:translate-x-1">
@@ -70,7 +74,7 @@ export default function ProjectsPage() {
                 </div>
 
                 <div className="border-t border-border pt-4 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
-                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
+                  <p className="editorial-label font-mono text-[10px] uppercase tracking-[0.18em]">
                     Built with
                   </p>
                   <TechnologyGrid items={project.technologies} />

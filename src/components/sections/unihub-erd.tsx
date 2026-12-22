@@ -235,7 +235,7 @@ export function UniHubERD() {
     return (
         <section className="space-y-6">
             <div>
-                <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+                <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
                     Database Architecture
                 </p>
                 <h2 className="mt-2 text-2xl font-semibold tracking-tight">

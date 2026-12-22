@@ -10,7 +10,7 @@ export default function AboutPage() {
     <main className="mx-auto w-full max-w-5xl flex-1 px-6 py-16 sm:py-24">
       <section className="grid gap-12 md:grid-cols-[minmax(0,1fr)_220px]">
         <div className="max-w-3xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             About Me
           </p>
           <h1 className="mt-5 text-5xl font-medium leading-tight tracking-tight sm:text-7xl">
@@ -30,14 +30,14 @@ export default function AboutPage() {
         </div>
 
         <aside className="border-t border-border pt-5 md:border-l md:border-t-0 md:pl-8">
-          <p className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.16em]">
             Currently
           </p>
           <p className="mt-3 font-medium">BTech Information Technology</p>
           <p className="mt-2 text-sm leading-6 text-muted-foreground">
             RK University, Gujarat
           </p>
-          <p className="mt-6 font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground">
+          <p className="editorial-label mt-6 font-mono text-xs uppercase tracking-[0.16em]">
             Interests
           </p>
           <p className="mt-3 text-sm leading-6 text-muted-foreground">
@@ -50,7 +50,7 @@ export default function AboutPage() {
       <section className="mt-20 border-t border-border pt-10">
         <div className="grid gap-10 md:grid-cols-2">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+            <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
               My Approach
             </p>
             <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -80,7 +80,7 @@ export default function AboutPage() {
       </section>
 
       <section className="mt-20 border-t border-border pt-10">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+        <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
           Technical Profile
         </p>
         <h2 className="mt-3 text-3xl font-medium tracking-tight">

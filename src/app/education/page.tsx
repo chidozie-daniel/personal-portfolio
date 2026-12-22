@@ -9,7 +9,7 @@ export default function EducationPage() {
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 px-6 py-16">
       <section className="max-w-3xl">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+        <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
           Academic Background
         </p>
 
@@ -39,13 +39,13 @@ export default function EducationPage() {
 
         <dl className="grid gap-6 py-8 sm:grid-cols-2 sm:gap-10">
           <div>
-            <dt className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <dt className="editorial-label font-mono text-xs uppercase tracking-[0.16em]">
               Study period
             </dt>
             <dd className="mt-2 font-medium">October 2024 — May 2028</dd>
           </div>
           <div>
-            <dt className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <dt className="editorial-label font-mono text-xs uppercase tracking-[0.16em]">
               Expected graduation
             </dt>
             <dd className="mt-2 font-medium">May 2028</dd>
@@ -53,7 +53,7 @@ export default function EducationPage() {
         </dl>
 
         <section className="mt-12 border-t border-border pt-10">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             University Work
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -77,7 +77,7 @@ export default function EducationPage() {
         </section>
 
         <section className="mt-12 border-t border-border pt-10">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Future Direction / 2028
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">

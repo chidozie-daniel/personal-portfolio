@@ -57,7 +57,7 @@ async function ProjectContent({
         </Link>
 
         <header className="mt-16 max-w-3xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Selected Project
           </p>
           <h1 className="mt-5 text-5xl font-medium tracking-tight sm:text-7xl">
@@ -91,7 +91,7 @@ async function ProjectContent({
         </header>
 
         <section className="mt-20 border-t border-border pt-10">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Project Overview
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -103,7 +103,7 @@ async function ProjectContent({
         </section>
 
         <section className="mt-20 border-t border-border pt-10">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Under the Hood
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -125,7 +125,7 @@ async function ProjectContent({
       </Link>
 
       <header className="mt-16 max-w-3xl">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+        <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
           Case Study / 01
         </p>
 
@@ -156,7 +156,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Context
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -207,7 +207,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Functionality
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -260,7 +260,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             In the Application
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -357,7 +357,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Under the Hood
           </p>
 
@@ -418,7 +418,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Engineering
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -464,7 +464,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Implementation
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -550,7 +550,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Reflection
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -635,7 +635,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Access & Identity
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight">
@@ -693,7 +693,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             System Design
           </p>
 
@@ -775,7 +775,7 @@ async function ProjectContent({
 
       <section className="mt-20 border-t border-border pt-10">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+          <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
             Data Management
           </p>
 

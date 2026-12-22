@@ -20,6 +20,33 @@
   animation: hero-cursor-blink 1s step-end infinite;
 }
 
+.editorial-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--primary);
+}
+
+.editorial-label::before {
+  content: "";
+  display: block;
+  width: 1.75rem;
+  height: 1px;
+  flex: 0 0 auto;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.project-title-rule::before {
+  content: "";
+  display: block;
+  width: 1.75rem;
+  height: 1px;
+  flex: 0 0 auto;
+  background: var(--primary);
+  opacity: 0.7;
+}
+
 ::selection {
   background: oklch(0.34 0.07 255 / 20%);
 }

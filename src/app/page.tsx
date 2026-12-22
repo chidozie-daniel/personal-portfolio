@@ -10,7 +10,7 @@ export default function Home() {
     <>
     <section className="mx-auto grid min-h-[75vh] max-w-5xl gap-12 px-6 py-20 md:grid-cols-[minmax(0,1.25fr)_minmax(260px,0.75fr)] md:items-center md:py-24">
       <div className="max-w-3xl">
-        <p className="mb-6 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+        <p className="editorial-label mb-6 font-mono text-xs uppercase tracking-[0.2em]">
           Information Technology Student
         </p>
 
@@ -65,7 +65,7 @@ export default function Home() {
                 <UserRound aria-hidden="true" size={34} strokeWidth={1.25} />
               </span>
               <span className="mt-5 text-sm font-medium">Profile photo</span>
-              <span className="mt-1 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+              <span className="editorial-label mt-1 font-mono text-[10px] uppercase tracking-[0.16em]">
                 Square crop / 1:1
               </span>
             </div>
@@ -85,7 +85,7 @@ export default function Home() {
 <section className="mx-auto max-w-5xl px-6 py-16">
   <div className="grid gap-8 border-y border-border py-10 md:grid-cols-[220px_1fr]">
     <div>
-      <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+      <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
         Selected Technologies
       </p>
       <p className="mt-3 text-sm leading-6 text-muted-foreground">
@@ -111,7 +111,7 @@ export default function Home() {
 
 <section className="mx-auto max-w-5xl px-6 pb-16">
   <div className="grid gap-8 border-b border-border pb-12 md:grid-cols-[220px_1fr]">
-    <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+    <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
       Future Direction
     </p>
     <div>
@@ -130,7 +130,7 @@ export default function Home() {
 <section className="mx-auto max-w-5xl px-6 py-20">
   <div className="mb-10 flex items-end justify-between">
     <div>
-      <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+      <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
         Selected Work
       </p>
       <h2 className="mt-3 text-3xl font-medium tracking-tight">

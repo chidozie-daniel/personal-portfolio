@@ -11,7 +11,7 @@ export default function ContactPage() {
       className="mx-auto w-full max-w-5xl px-6 py-16 sm:py-24"
     >
       <div className="max-w-3xl">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
+        <p className="editorial-label font-mono text-xs uppercase tracking-[0.2em]">
           Get in touch
         </p>
         <h1
@@ -30,13 +30,13 @@ export default function ContactPage() {
         <section aria-labelledby="contact-email" className="border-t border-border pt-5">
           <h2
             id="contact-email"
-            className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground"
+            className="editorial-label font-mono text-xs uppercase tracking-[0.16em]"
           >
             Email
           </h2>
           <a
             href="mailto:dchidozie06@hotmail.com"
-            className="mt-3 inline-block break-all text-base font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-primary focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+            className="mt-3 block break-all text-base font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-primary focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
           >
             dchidozie06@hotmail.com
           </a>
@@ -45,7 +45,7 @@ export default function ContactPage() {
         <section aria-labelledby="contact-github" className="border-t border-border pt-5">
           <h2
             id="contact-github"
-            className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground"
+            className="editorial-label font-mono text-xs uppercase tracking-[0.16em]"
           >
             GitHub
           </h2>
@@ -53,7 +53,7 @@ export default function ContactPage() {
             href="https://github.com/chidozie-daniel/"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-3 inline-block text-base font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-primary focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+            className="mt-3 block text-base font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-primary focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
           >
             github.com/chidozie-daniel
             <span className="sr-only"> (opens in a new tab)</span>
@@ -63,7 +63,7 @@ export default function ContactPage() {
         <section aria-labelledby="contact-linkedin" className="border-t border-border pt-5">
           <h2
             id="contact-linkedin"
-            className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground"
+            className="editorial-label font-mono text-xs uppercase tracking-[0.16em]"
           >
             LinkedIn
           </h2>
@@ -71,7 +71,7 @@ export default function ContactPage() {
             href="https://www.linkedin.com/in/chidozie-daniel-252981331/"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-3 inline-block text-base font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-primary focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+            className="mt-3 block text-base font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-primary focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
           >
             linkedin.com/in/chidozie-daniel
             <span className="sr-only"> (opens in a new tab)</span>
